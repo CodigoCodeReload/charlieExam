@@ -1,17 +1,38 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Juego Simple</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Juego del Snake</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <h1>Mi Juego</h1>
-    <div id="game-container">
-        <!-- Aquí irá el contenido del juego -->
-        <p>¡Bienvenido al juego!</p>
+
+  <div class="game-container">
+    <header>
+      <h1>SNAKE</h1>
+      <div class="scoreboard">
+        <div class="score-box">Puntos: <span id="score">0</span></div>
+        <div class="score-box">Récord: <span id="high-score">0</span></div>
+      </div>
+    </header>
+
+    <div class="canvas-wrapper">
+      <canvas id="gameCanvas" width="400" height="400"></canvas>
+      
+      <!-- Pantalla superpuesta (Inicio / Game Over) -->
+      <div id="overlay" class="overlay">
+        <h2 id="overlay-title">¡Bienvenido!</h2>
+        <p id="overlay-msg">Presiona el botón para comenzar</p>
+        <button id="start-btn">Iniciar Juego</button>
+      </div>
     </div>
-    <script src="script.js"></script>
+
+    <div class="controls-hint">
+      <p>Controles: <strong>Flechas del teclado</strong> o <strong>WASD</strong></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
 </body>
 </html>
